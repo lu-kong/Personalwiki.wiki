@@ -1,5 +1,3 @@
-# C++ 
-
 ## Basics
 * Namespaces: many things are in `std::` namespace
     * e.g. std::cout, std::cin,...
