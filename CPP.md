@@ -7,3 +7,4 @@
     * Basic grammar rules...
 1. [Types and Structs](cpp_typestructs/)
 1. [Streams](cpp_streams/)
+1. [Initialization](cpp_initialization/)
