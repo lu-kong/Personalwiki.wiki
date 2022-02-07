@@ -49,3 +49,39 @@ void shift(vector<std::pair<int, int>>& nums) { //ref to the variable, ok
     }
 }
 ```
+* `l-value` and `r-value`: `l-value` can appear on the **left** or **right** of an `=`. It has a name and can be referenced. While on the other hand, `r-value` do not have a name and appear only on the **right** of `=`. `r-value` can not be refered.
+```c++
+void shift(vector<std::pair<int, int>>& nums) {
+    for (auto& [num1, num2]: nums) {
+        num1++;
+        num2++;
+    }
+}
+shift({{1, 1}});
+// {{1, 1}} is an rvalue, it can’t be referenced
+//correction
+auto my_nums = {{1,1}};
+shift(my_nums);      //That works!
+```
+### Const and Const Reference
+* `const` indicates a variable can't be modified.
+```c++
+std::vector<int> vec{1, 2, 3};
+const std::vector<int> c_vec{7, 8}; // a const variable
+std::vector<int>& ref = vec; // a regular reference
+const std::vector<int>& c_ref = vec; // a const reference
+
+vec.push_back(3); // OKAY
+c_vec.push_back(3); // BAD - const
+ref.push_back(3); // OKAY
+c_ref.push_back(3); // BAD - const
+
+std::vector<int>& bad_ref = c_vec;
+//BAD - can't declare non-const ref to const vector
+const std::vector<int>& bad_ref = c_vec; //fixed
+const std::vector<int>& ref = c_ref;     //same for const ref, can only referenced to const variable.
+
+const auto& c_a_ref = c_ref; //works as const reference
+const auto copy = c_ref; //works as const copy
+```
+
