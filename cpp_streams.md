@@ -1,5 +1,4 @@
 ## Streams
-***
 `stream`: an abstraction for input/output. Streams convert between _data_ and the _string representation of data_.
 
 ### cout
@@ -55,5 +54,25 @@ std::getline(input,line);  //get a line from "text.txt" and line get the string 
 input >> fakeline;         //fakeline only get the first word of the next line.
 ```
 ### Some other iostreams
-* `std::istringstream` get string input
 * `std::ostringstream` send string output
+```c++
+string IntegerToString(int Myint) {
+    std::ostringstream converter;
+    converter << Myint;
+    return converter.str();
+```
+* `std::istringstream` get string input
+```c++
+int StringToInteger(const string& str) {
+    std::istringstream formator(str);
+    int res;
+    if (formator >> res) {
+        char c;
+        if (formator >> c) {
+            throw std::domain_error(string("Find a char ..."));
+        }
+        return res;
+    }
+    throw std::domain_error(string("no int found"));
+```
+
