@@ -5,7 +5,7 @@
     * Semicolons at EOL
     * Primitive types
     * Basic grammar rules...
-
+1. [Types and Structs](cpp_typestructs/)
 ## Types and Structs
 ### Types
 * C++ Fundamental types:
