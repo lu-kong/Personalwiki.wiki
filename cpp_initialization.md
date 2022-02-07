@@ -29,7 +29,7 @@ string f{"Frankie"};
 ### Attention to `auto`
 * `auto` assigns types automatically to the variable when initiated.
 * We use it to reduce long type names
-* Structure binding
+### Structure binding
 ```c++
 //before binding
 auto p =
