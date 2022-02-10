@@ -53,4 +53,4 @@ std::queue<int, std::vector<int>> stack_vector; // Container = std::vector
   * Attention to the `const K`, you know why it is const?
 * if using simple data types/you’re familiar with hash functions, use `std::unordered_map` and `std::unordered_set`.
 
-
+[Next, Iterator and Pointer](cpp_pointer/)
