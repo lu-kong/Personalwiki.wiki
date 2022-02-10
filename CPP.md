@@ -10,3 +10,4 @@
 1. [Initialization](cpp_initialization/)
 1. [Reference](cpp_reference/)
 1. [Container](cpp_containers/)
+1. [Iterator and Pointer](cpp_pointer/)
