@@ -60,3 +60,5 @@ just a bit of time)
 * Pointers are objects that store and address and type of variable.
 * To get the value of a pointer, we can dereference it (get the object referenced by
 the pointer)
+
+[Next, Class](cpp_class/)
