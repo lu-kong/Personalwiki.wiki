@@ -1,4 +1,5 @@
 # Programming Languages
 
 ## C++ 
-[C++](CPP/)
+1. [C++](CPP/)
+1. [Python](python/)
