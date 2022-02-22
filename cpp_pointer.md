@@ -61,4 +61,4 @@ just a bit of time)
 * To get the value of a pointer, we can dereference it (get the object referenced by
 the pointer)
 
-[Next, Class](cpp_class/)
+[Next, Class](cpp_class)
