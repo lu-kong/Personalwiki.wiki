@@ -34,32 +34,4 @@ void Student::setAge(int age) {...}
 * use `this` to avoid ambiguity.
 * Constructor and Destructor. `Destructor` is defined by `Class_name::~Class_name`. Just like all member functions, declare it in the .h and implement in the .cpp!
 
-### Some Intro for template.
-* Not fix for input types. write a general class/struct that accept all types as inputs.
-```c++
-//mypair.h
-template<typename First, typename Second> class MyPair {
-    public:
-        First getFirst();
-        Second getSecond();
-        void setFirst(First f);
-        void setSecond(Second f);
-    private:
-        First first;
-        Second second;
-};
-
-//mypair.cpp
-#include “mypair.h”
-template<typename First, typename Second>
-First MyPair::getFirst(){
-    return first;
-}
-
-template<typename Second, typename First>
-Second MyPair::getSecond(){
-    return second;
-}
-```
-* **IMPORTANT**: When writing a template headfile, we should `include` the corresponded **.cpp**. Templates don’t emit code until instantiated, so include the `.cpp` in the `.h` instead of the other way around!
-
+[Next, Template Classes](cpp_template_classes)
